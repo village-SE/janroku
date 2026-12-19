@@ -9916,12 +9916,54 @@
     "mn14fr018ak4",
     "mn14g3xua5px"
    ],
-   "hanchan": []
+   "hanchan": [
+    {
+     "hanchan_id": "mxuctextgd89",
+     "played_at": "2026-12-19T11:48:00.000Z",
+     "created_at": "2026-12-19T11:49:00.257Z",
+     "seats": [
+      "mn14exzfwtni",
+      "mn14fcjkyhqg",
+      "mn14fr018ak4",
+      "mn14g3xua5px"
+     ],
+     "results": [
+      {
+       "player_id": "mn14fr018ak4",
+       "point": 47,
+       "final_score": 0,
+       "seat": 2,
+       "rank": 1
+      },
+      {
+       "player_id": "mn14exzfwtni",
+       "point": 3,
+       "final_score": 0,
+       "seat": 0,
+       "rank": 2
+      },
+      {
+       "player_id": "mn14g3xua5px",
+       "point": -20,
+       "final_score": 0,
+       "seat": 3,
+       "rank": 3
+      },
+      {
+       "player_id": "mn14fcjkyhqg",
+       "point": -30,
+       "final_score": 0,
+       "seat": 1,
+       "rank": 4
+      }
+     ]
+    }
+   ]
   }
  ],
  "active_session": "mxuct29sub6v",
  "settings": {
   "ranking_start": "2026-07-01"
  },
- "updated_at": "2026-12-19T11:48:47.408Z"
+ "updated_at": "2026-12-19T11:49:00.257Z"
 }
