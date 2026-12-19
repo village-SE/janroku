@@ -9896,11 +9896,32 @@
     "mn14g3xua5px"
    ],
    "hanchan": []
+  },
+  {
+   "session_id": "mxuct29sub6v",
+   "title": "2026-12-19 対局",
+   "created_at": "2026-12-19T11:48:43.840Z",
+   "rule": {
+    "initial_score": 25000,
+    "uma": [
+     20,
+     10,
+     -10,
+     -20
+    ]
+   },
+   "seats": [
+    "mn14exzfwtni",
+    "mn14fcjkyhqg",
+    "mn14fr018ak4",
+    "mn14g3xua5px"
+   ],
+   "hanchan": []
   }
  ],
  "active_session": null,
  "settings": {
   "ranking_start": "2026-07-01"
  },
- "updated_at": "2026-12-19T11:48:42.561Z"
+ "updated_at": "2026-12-19T11:48:44.405Z"
 }
