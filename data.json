@@ -10433,6 +10433,47 @@
        "rank": 4
       }
      ]
+    },
+    {
+     "hanchan_id": "mybn1wreb8l8",
+     "played_at": "2026-12-31T13:25:00.000Z",
+     "created_at": "2026-12-31T14:07:37.754Z",
+     "seats": [
+      "mn14exzfwtni",
+      "mn14fcjkyhqg",
+      "mn14fr018ak4",
+      "mn14g3xua5px"
+     ],
+     "results": [
+      {
+       "player_id": "mn14exzfwtni",
+       "point": 50,
+       "final_score": 0,
+       "seat": 0,
+       "rank": 1
+      },
+      {
+       "player_id": "mn14fcjkyhqg",
+       "point": 12,
+       "final_score": 0,
+       "seat": 1,
+       "rank": 2
+      },
+      {
+       "player_id": "mn14fr018ak4",
+       "point": -21,
+       "final_score": 0,
+       "seat": 2,
+       "rank": 3
+      },
+      {
+       "player_id": "mn14g3xua5px",
+       "point": -41,
+       "final_score": 0,
+       "seat": 3,
+       "rank": 4
+      }
+     ]
     }
    ]
   }
@@ -10441,5 +10482,5 @@
  "settings": {
   "ranking_start": "2026-07-01"
  },
- "updated_at": "2026-12-31T13:25:28.318Z"
+ "updated_at": "2026-12-31T14:07:37.754Z"
 }
