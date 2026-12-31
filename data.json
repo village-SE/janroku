@@ -10331,11 +10331,32 @@
      ]
     }
    ]
+  },
+  {
+   "session_id": "mybhqj0cih4c",
+   "title": "2026-12-31 対局",
+   "created_at": "2026-12-31T11:38:48.636Z",
+   "rule": {
+    "initial_score": 25000,
+    "uma": [
+     20,
+     10,
+     -10,
+     -20
+    ]
+   },
+   "seats": [
+    "mn14exzfwtni",
+    "mn14fcjkyhqg",
+    "mn14flzgnzpr",
+    "mn14g3xua5px"
+   ],
+   "hanchan": []
   }
  ],
  "active_session": null,
  "settings": {
   "ranking_start": "2026-07-01"
  },
- "updated_at": "2026-12-31T11:38:21.363Z"
+ "updated_at": "2026-12-31T11:38:48.636Z"
 }
